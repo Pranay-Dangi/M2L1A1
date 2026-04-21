@@ -1,0 +1,19 @@
+h3{
+    color: brown;
+    background-color: black;
+}
+#Styles{
+    color: black;
+    background-color: aqua;
+}
+.Myclass{
+    color: burlywood;
+    background-color: black;
+}
+*{
+    background-color: blanchedalmond;
+}
+h5,h6{
+    color: beige;
+    background-color: brown;
+}
